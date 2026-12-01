@@ -5,7 +5,7 @@ dns.setServers(['8.8.8.8', '8.8.4.4']);
 
 import { MongoClient } from 'mongodb'
 
-const url = "mongodb+srv://pazarenagraj_db_user:J3Ef90frBDgoAtkI@cluster0.kuezwdy.mongodb.net/?appName=Cluster0";
+const url = "<MongoDB_Atlas_Url>";
 const dbName = "node-project";
 export const collectionName = "todo";
 const client = new MongoClient(url)
